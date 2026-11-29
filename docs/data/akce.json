@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T05:10+00:00",
- "today": "2026-11-28",
+ "updated": "2026-11-29T05:15+00:00",
+ "today": "2026-11-29",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,13 +310,6 @@
    "lng": 15.8176357
   },
   {
-   "id": "penny:3-501551",
-   "chain": "penny",
-   "where": "Jaroměř, Na Cihelách 13",
-   "lat": 50.34926,
-   "lng": 15.91231
-  },
-  {
    "id": "penny:3-501567",
    "chain": "penny",
    "where": "Broumov, U Dolní Brány 313",
@@ -399,6 +392,13 @@
    "where": "Náchod, Běloveská 2085",
    "lat": 50.41796,
    "lng": 16.17687
+  },
+  {
+   "id": "penny:3-501551",
+   "chain": "penny",
+   "where": "Jaroměř, Na Cihelách 13",
+   "lat": 50.34926,
+   "lng": 15.91231
   }
  ],
  "offers": [
@@ -10066,7 +10066,7 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1210,
+   "count": 1211,
    "warning": null
   },
   "penny": {
