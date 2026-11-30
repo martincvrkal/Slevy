@@ -241,5 +241,51 @@
   "problems": [
    "neočekávaná jednotka ks"
   ]
+ },
+ {
+  "chain": "penny",
+  "name": "Škrob bramborový jemný Karlova Koruna",
+  "price": 19.9,
+  "orig": null,
+  "pct": null,
+  "card": 14.9,
+  "q": 0.25,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-02",
+  "to": "2026-12-08",
+  "limit": null,
+  "stores": null,
+  "only": null,
+  "source": "penny-web",
+  "url": "https://www.penny.cz/nabidky",
+  "rawId": "88-301071",
+  "p": "brambory",
+  "problems": [
+   "cena 79.60 Kč/kg mimo rozsah 5–70"
+  ]
+ },
+ {
+  "chain": "penny",
+  "name": "Máslo 82% Boni",
+  "price": 19.9,
+  "orig": 36.9,
+  "pct": 46,
+  "card": null,
+  "q": 0.25,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-02",
+  "to": "2026-12-08",
+  "limit": null,
+  "stores": null,
+  "only": null,
+  "source": "penny-web",
+  "url": "https://www.penny.cz/nabidky",
+  "rawId": "88-301827",
+  "p": "maslo",
+  "problems": [
+   "cena 79.60 Kč/kg mimo rozsah 80–700"
+  ]
  }
 ]
