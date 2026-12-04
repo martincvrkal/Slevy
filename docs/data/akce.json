@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T03:47+00:00",
- "today": "2026-12-03",
+ "updated": "2026-12-04T05:12+00:00",
+ "today": "2026-12-04",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -4506,6 +4506,54 @@
    "perUnit": false,
    "from": "2026-12-02",
    "to": "2026-12-03",
+   "limit": null,
+   "stores": [
+    "kaufland:CZ1410",
+    "kaufland:CZ1850",
+    "kaufland:CZ4410"
+   ],
+   "only": null,
+   "source": "kaufland-web",
+   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+   "rawId": "20280560",
+   "p": "maslo"
+  },
+  {
+   "chain": "kaufland",
+   "name": "K-Classic Máslo",
+   "price": 29.9,
+   "orig": null,
+   "pct": null,
+   "card": null,
+   "q": 0.25,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-04",
+   "to": "2026-12-06",
+   "limit": null,
+   "stores": [
+    "kaufland:CZ1410",
+    "kaufland:CZ1850",
+    "kaufland:CZ4410"
+   ],
+   "only": null,
+   "source": "kaufland-web",
+   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+   "rawId": "00600130",
+   "p": "maslo"
+  },
+  {
+   "chain": "kaufland",
+   "name": "Máslo",
+   "price": 29.9,
+   "orig": null,
+   "pct": null,
+   "card": null,
+   "q": 0.25,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-04",
+   "to": "2026-12-06",
    "limit": null,
    "stores": [
     "kaufland:CZ1410",
