@@ -297,33 +297,6 @@
   ]
  },
  {
-  "chain": "kaufland",
-  "name": "K-Classic Slunečnicový olej",
-  "price": null,
-  "orig": null,
-  "pct": null,
-  "card": 24.9,
-  "q": 1.0,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-05",
-  "to": "2026-12-05",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00100724",
-  "p": "olej",
-  "problems": [
-   "chybí cena"
-  ]
- },
- {
   "chain": "penny",
   "name": "Škrob bramborový jemný Karlova Koruna",
   "price": 19.9,
