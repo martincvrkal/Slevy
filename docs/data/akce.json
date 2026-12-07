@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T13:27+00:00",
- "today": "2026-12-06",
+ "updated": "2026-12-07T15:16+00:00",
+ "today": "2026-12-07",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -1192,30 +1192,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "20722483",
-   "p": "chleb"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Rustikální bramborový chléb",
-   "price": 31.9,
-   "orig": 39.9,
-   "pct": 20,
-   "card": null,
-   "q": 0.4,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20313045",
    "p": "chleb"
   },
   {
@@ -4111,6 +4087,26 @@
    "p": "kava"
   },
   {
+   "chain": "penny",
+   "name": "Káva mletá Jihlavanka Standard",
+   "price": 159.9,
+   "orig": 299.9,
+   "pct": 47,
+   "card": null,
+   "q": 1.0,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-09",
+   "to": "2026-12-15",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-502133",
+   "p": "kava"
+  },
+  {
    "chain": "kaufland",
    "name": "Aspius Mini kuře vykostěné růžový pepř",
    "price": 119.9,
@@ -4396,54 +4392,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00162583",
-   "p": "maslo"
-  },
-  {
-   "chain": "kaufland",
-   "name": "K-Classic Máslo",
-   "price": 24.9,
-   "orig": 36.9,
-   "pct": 32,
-   "card": 19.9,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-11",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00600130",
-   "p": "maslo"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Tatra Máslo",
-   "price": 29.9,
-   "orig": 52.9,
-   "pct": 43,
-   "card": null,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00074941",
    "p": "maslo"
   },
   {
@@ -5428,30 +5376,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "K-Classic Vepřové párky",
-   "price": 79.9,
-   "orig": 94.9,
-   "pct": 15,
-   "card": null,
-   "q": 0.75,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20279142",
-   "p": "parky"
-  },
-  {
-   "chain": "kaufland",
    "name": "Ponnath Frankfurtské párky",
    "price": 36.9,
    "orig": 69.9,
@@ -6172,54 +6096,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "K-JARMARK Šunková klobása Delikates",
-   "price": 15.9,
-   "orig": 25.9,
-   "pct": 38,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00114226",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
-   "name": "K-JARMARK Šunka od kosti",
-   "price": 22.9,
-   "orig": 31.9,
-   "pct": 28,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00143376",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
    "name": "K-CLASSIC Selská šunka",
    "price": 32.9,
    "orig": 46.9,
@@ -6907,6 +6783,26 @@
    "p": "sunka"
   },
   {
+   "chain": "penny",
+   "name": "Salám šunkový Řezníkův talíř",
+   "price": 12.9,
+   "orig": 18.9,
+   "pct": 32,
+   "card": null,
+   "q": 0.1,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-09",
+   "to": "2026-12-15",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-300058",
+   "p": "sunka"
+  },
+  {
    "chain": "kaufland",
    "name": "K-FREE Čerstvý sýr s nízkým obsahem laktózy",
    "price": 26.9,
@@ -7480,54 +7376,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "01004316",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Président Plátkový sýr",
-   "price": 31.9,
-   "orig": null,
-   "pct": null,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00016502",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Sedlčanský Hermelín Nalož mě Originál",
-   "price": 114.9,
-   "orig": 149.9,
-   "pct": 23,
-   "card": null,
-   "q": 0.32,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-13",
-   "to": "2026-11-15",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20988375",
    "p": "syr"
   },
   {
@@ -9235,6 +9083,26 @@
    "p": "syr"
   },
   {
+   "chain": "penny",
+   "name": "Sýr Eidam 30% plátky Karlova Koruna",
+   "price": 14.9,
+   "orig": 21.9,
+   "pct": 32,
+   "card": null,
+   "q": 0.1,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-09",
+   "to": "2026-12-15",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-205998",
+   "p": "syr"
+  },
+  {
    "chain": "kaufland",
    "name": "K-Bio Špaldové špagety celozrnné",
    "price": 39.9,
@@ -9731,6 +9599,26 @@
    "p": "vejce"
   },
   {
+   "chain": "penny",
+   "name": "Vejce čerstvá M",
+   "price": 69.9,
+   "orig": null,
+   "pct": null,
+   "card": null,
+   "q": 30.0,
+   "u": "ks",
+   "perUnit": false,
+   "from": "2026-12-09",
+   "to": "2026-12-15",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-208035",
+   "p": "vejce"
+  },
+  {
    "chain": "kaufland",
    "name": "Snadné vaření Plněná krkovička s rozmarýnem",
    "price": 129.9,
@@ -9830,12 +9718,12 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1187,
+   "count": 1150,
    "warning": null
   },
   "penny": {
    "ok": true,
-   "count": 31,
+   "count": 56,
    "warning": null
   },
   "lidl": {
