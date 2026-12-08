@@ -297,6 +297,141 @@
   ]
  },
  {
+  "chain": "kaufland",
+  "name": "Jablko granátové",
+  "price": 19.9,
+  "orig": 34.9,
+  "pct": 42,
+  "card": null,
+  "q": 1.0,
+  "u": "ks",
+  "perUnit": false,
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "09701168",
+  "p": "jablka",
+  "problems": [
+   "neočekávaná jednotka ks"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "K-Classic Brambor. šišky/Vaječ. špecle",
+  "price": 36.9,
+  "orig": 44.9,
+  "pct": 17,
+  "card": null,
+  "q": 0.5,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "01207025",
+  "p": "vejce",
+  "problems": [
+   "neočekávaná jednotka kg"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Terra Creta Olivový olej",
+  "price": 299.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.5,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00126699",
+  "p": "olej",
+  "problems": [
+   "cena 599.80 Kč/l mimo rozsah 25–450"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Hello Šťáva jablko",
+  "price": 24.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 1.0,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00040509",
+  "p": "jablka",
+  "problems": [
+   "neočekávaná jednotka l"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "RUSSELL HOBBS Rozprašovač na ocet/olej 100 ml",
+  "price": 169.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 1.0,
+  "u": "ks",
+  "perUnit": true,
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "20918579",
+  "p": "olej",
+  "problems": [
+   "neočekávaná jednotka ks"
+  ]
+ },
+ {
   "chain": "penny",
   "name": "Škrob bramborový jemný Karlova Koruna",
   "price": 19.9,
