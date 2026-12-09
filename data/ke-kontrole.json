@@ -1,303 +1,6 @@
 [
  {
   "chain": "kaufland",
-  "name": "Tatra Salko Zahuštěné slazené mléko různé druhy",
-  "price": 46.9,
-  "orig": 76.9,
-  "pct": 39,
-  "card": null,
-  "q": 0.397,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00410461",
-  "p": "mleko",
-  "problems": [
-   "neočekávaná jednotka kg"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Tatra Salko Zahuštěné slazené mléko",
-  "price": 34.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 0.397,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00400074",
-  "p": "mleko",
-  "problems": [
-   "neočekávaná jednotka kg"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Pirohy s bramborovo-bryndzovou náplní/ s pažitkou",
-  "price": 73.9,
-  "orig": 96.9,
-  "pct": 23,
-  "card": null,
-  "q": 1.0,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00152545",
-  "p": "brambory",
-  "problems": [
-   "cena 73.90 Kč/kg mimo rozsah 5–70"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Costa d'Oro Olivový olej Extra Virgin",
-  "price": 229.9,
-  "orig": 469.9,
-  "pct": 51,
-  "card": null,
-  "q": 0.5,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00157658",
-  "p": "olej",
-  "problems": [
-   "cena 459.80 Kč/l mimo rozsah 25–450"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Jacobs Instatní káva",
-  "price": 74.9,
-  "orig": 99.9,
-  "pct": 25,
-  "card": null,
-  "q": 20.0,
-  "u": "ks",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20777546",
-  "p": "kava",
-  "problems": [
-   "neočekávaná jednotka ks"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Moravský vaječný tradiční Alkoholický nápoj různé druhy",
-  "price": 89.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 0.5,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00114060",
-  "p": "vejce",
-  "problems": [
-   "neočekávaná jednotka l"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Nutrilon Advanced Batolecí mléko",
-  "price": 399.9,
-  "orig": 459.9,
-  "pct": 13,
-  "card": null,
-  "q": 0.8,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00070577",
-  "p": "mleko",
-  "problems": [
-   "neočekávaná jednotka kg"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Beba Kojenecké mléko",
-  "price": 199.9,
-  "orig": null,
-  "pct": 4,
-  "card": null,
-  "q": 0.5,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20176456",
-  "p": "mleko",
-  "problems": [
-   "neočekávaná jednotka kg"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Moravia Čerstvé mléko",
-  "price": null,
-  "orig": null,
-  "pct": null,
-  "card": 18.9,
-  "q": 1.0,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20173803",
-  "p": "mleko",
-  "problems": [
-   "chybí cena"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Vonná svíčka 115 g jablko a skořice",
-  "price": 94.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 1.0,
-  "u": "ks",
-  "perUnit": true,
-  "from": "2026-11-25",
-  "to": "2026-12-26",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20965575",
-  "p": "jablka",
-  "problems": [
-   "neočekávaná jednotka ks"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "SILVERCREST Sítko na mouku/cukr",
-  "price": 44.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 1.0,
-  "u": "ks",
-  "perUnit": true,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20980971",
-  "p": "cukr",
-  "problems": [
-   "neočekávaná jednotka ks"
-  ]
- },
- {
-  "chain": "kaufland",
   "name": "Jablko granátové",
   "price": 19.9,
   "orig": 34.9,
@@ -406,6 +109,33 @@
  },
  {
   "chain": "kaufland",
+  "name": "Vonná svíčka 115 g jablko a skořice",
+  "price": 94.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 1.0,
+  "u": "ks",
+  "perUnit": true,
+  "from": "2026-11-25",
+  "to": "2026-12-26",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "20965575",
+  "p": "jablka",
+  "problems": [
+   "neočekávaná jednotka ks"
+  ]
+ },
+ {
+  "chain": "kaufland",
   "name": "RUSSELL HOBBS Rozprašovač na ocet/olej 100 ml",
   "price": 169.9,
   "orig": null,
@@ -429,52 +159,6 @@
   "p": "olej",
   "problems": [
    "neočekávaná jednotka ks"
-  ]
- },
- {
-  "chain": "penny",
-  "name": "Škrob bramborový jemný Karlova Koruna",
-  "price": 19.9,
-  "orig": null,
-  "pct": null,
-  "card": 14.9,
-  "q": 0.25,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": null,
-  "only": null,
-  "source": "penny-web",
-  "url": "https://www.penny.cz/nabidky",
-  "rawId": "88-301071",
-  "p": "brambory",
-  "problems": [
-   "cena 79.60 Kč/kg mimo rozsah 5–70"
-  ]
- },
- {
-  "chain": "penny",
-  "name": "Máslo 82% Boni",
-  "price": 19.9,
-  "orig": 36.9,
-  "pct": 46,
-  "card": null,
-  "q": 0.25,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "limit": null,
-  "stores": null,
-  "only": null,
-  "source": "penny-web",
-  "url": "https://www.penny.cz/nabidky",
-  "rawId": "88-301827",
-  "p": "maslo",
-  "problems": [
-   "cena 79.60 Kč/kg mimo rozsah 80–700"
   ]
  }
 ]
