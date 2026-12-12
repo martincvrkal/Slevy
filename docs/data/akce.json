@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T20:49+00:00",
- "today": "2026-12-11",
+ "updated": "2026-12-12T19:37+00:00",
+ "today": "2026-12-12",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,6 +310,13 @@
    "lng": 15.8176357
   },
   {
+   "id": "penny:3-501084",
+   "chain": "penny",
+   "where": "Dvůr Králové, 17. Listopadu 3018",
+   "lat": 50.42889,
+   "lng": 15.81778
+  },
+  {
    "id": "penny:3-501757",
    "chain": "penny",
    "where": "Nové Město nad Metují, T. G. Masaryka 2002",
@@ -392,13 +399,6 @@
    "where": "Jaroměř, Na Cihelách 13",
    "lat": 50.34926,
    "lng": 15.91231
-  },
-  {
-   "id": "penny:3-501084",
-   "chain": "penny",
-   "where": "Dvůr Králové, 17. Listopadu 3018",
-   "lat": 50.42889,
-   "lng": 15.81778
   }
  ],
  "offers": [
@@ -2733,9 +2733,9 @@
   {
    "chain": "kaufland",
    "name": "K-Jarmark Jogurt ochucený",
-   "price": 7.5,
+   "price": 6.9,
    "orig": 9.9,
-   "pct": 24,
+   "pct": 30,
    "card": null,
    "q": 0.15,
    "u": "kg",
@@ -2853,9 +2853,9 @@
   {
    "chain": "kaufland",
    "name": "Olma Řecký jogurt tuk 0,8 %/1 %, různé druhy",
-   "price": 13.9,
+   "price": 11.9,
    "orig": 19.9,
-   "pct": 30,
+   "pct": 40,
    "card": null,
    "q": 0.14,
    "u": "kg",
@@ -9623,6 +9623,30 @@
    "p": "vejce"
   },
   {
+   "chain": "kaufland",
+   "name": "Čerstvá vejce podestýlková velikost M",
+   "price": 89.9,
+   "orig": null,
+   "pct": null,
+   "card": 74.9,
+   "q": 30.0,
+   "u": "ks",
+   "perUnit": false,
+   "from": "2026-12-14",
+   "to": "2026-12-15",
+   "limit": null,
+   "stores": [
+    "kaufland:CZ1410",
+    "kaufland:CZ1850",
+    "kaufland:CZ4410"
+   ],
+   "only": null,
+   "source": "kaufland-web",
+   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+   "rawId": "00140438",
+   "p": "vejce"
+  },
+  {
    "chain": "penny",
    "name": "Vejce čerstvá M",
    "price": 69.9,
@@ -9786,7 +9810,7 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1167,
+   "count": 1166,
    "warning": null
   },
   "penny": {
