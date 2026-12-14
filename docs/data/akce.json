@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T19:03+00:00",
- "today": "2026-12-13",
+ "updated": "2026-12-14T20:50+00:00",
+ "today": "2026-12-14",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,6 +310,20 @@
    "lng": 15.8176357
   },
   {
+   "id": "penny:3-501731",
+   "chain": "penny",
+   "where": "Náchod, Pražská 373",
+   "lat": 50.40861,
+   "lng": 16.15778
+  },
+  {
+   "id": "penny:3-501049",
+   "chain": "penny",
+   "where": "Jaroměř, Na kameni 23",
+   "lat": 50.35667,
+   "lng": 15.91556
+  },
+  {
    "id": "penny:3-501108",
    "chain": "penny",
    "where": "Dobruška, Solnická 59",
@@ -385,20 +399,6 @@
    "where": "Nové Město nad Metují, T. G. Masaryka 2002",
    "lat": 50.35941,
    "lng": 16.14758
-  },
-  {
-   "id": "penny:3-501731",
-   "chain": "penny",
-   "where": "Náchod, Pražská 373",
-   "lat": 50.40861,
-   "lng": 16.15778
-  },
-  {
-   "id": "penny:3-501049",
-   "chain": "penny",
-   "where": "Jaroměř, Na kameni 23",
-   "lat": 50.35667,
-   "lng": 15.91556
   }
  ],
  "offers": [
@@ -1244,30 +1244,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "Mistrovský chléb",
-   "price": 24.9,
-   "orig": 29.9,
-   "pct": 16,
-   "card": null,
-   "q": 0.5,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20909085",
-   "p": "chleb"
-  },
-  {
-   "chain": "kaufland",
    "name": "Slunečnicový chléb",
    "price": 19.9,
    "orig": 27.9,
@@ -1772,30 +1748,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "Jablka",
-   "price": 34.9,
-   "orig": null,
-   "pct": null,
-   "card": null,
-   "q": 2.0,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "09701163",
-   "p": "jablka"
-  },
-  {
-   "chain": "kaufland",
    "name": "Jablka Šampion",
    "price": 19.9,
    "orig": 29.9,
@@ -2152,30 +2104,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00404682",
-   "p": "jogurt"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Pierot Jogurt smetanový různé druhy",
-   "price": 9.9,
-   "orig": 20.9,
-   "pct": 52,
-   "card": null,
-   "q": 0.15,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20934190",
    "p": "jogurt"
   },
   {
@@ -2685,9 +2613,9 @@
   {
    "chain": "kaufland",
    "name": "Můj Skyr Jogurt islandského typu",
-   "price": 14.9,
+   "price": 12.9,
    "orig": 20.9,
-   "pct": 28,
+   "pct": 38,
    "card": null,
    "q": 0.13,
    "u": "kg",
@@ -2757,10 +2685,10 @@
   {
    "chain": "kaufland",
    "name": "Hollandia Selský jogurt bílý",
-   "price": 16.9,
+   "price": 14.9,
    "orig": 29.9,
-   "pct": 43,
-   "card": 14.9,
+   "pct": 50,
+   "card": null,
    "q": 0.5,
    "u": "kg",
    "perUnit": false,
@@ -2805,10 +2733,10 @@
   {
    "chain": "kaufland",
    "name": "Zorba Jogurt smetanový tuk 10 %",
-   "price": 19.9,
+   "price": 15.9,
    "orig": 32.9,
-   "pct": 39,
-   "card": 17.9,
+   "pct": 51,
+   "card": null,
    "q": 0.33,
    "u": "kg",
    "perUnit": false,
@@ -4105,9 +4033,9 @@
   {
    "chain": "kaufland",
    "name": "K-Purland Kuře bez drobů balené",
-   "price": 59.9,
+   "price": 49.9,
    "orig": 89.9,
-   "pct": 33,
+   "pct": 44,
    "card": null,
    "q": 1.0,
    "u": "kg",
@@ -4129,9 +4057,9 @@
   {
    "chain": "kaufland",
    "name": "Kuře bez drobů",
-   "price": 59.9,
+   "price": 49.9,
    "orig": 64.9,
-   "pct": 7,
+   "pct": 23,
    "card": null,
    "q": 1.0,
    "u": "kg",
@@ -4480,30 +4408,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00410682",
-   "p": "mleko"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Tatra Mléko trvanlivé",
-   "price": 10.9,
-   "orig": null,
-   "pct": null,
-   "card": 9.9,
-   "q": 1.0,
-   "u": "l",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00131222",
    "p": "mleko"
   },
   {
@@ -5321,9 +5225,9 @@
   {
    "chain": "kaufland",
    "name": "Vodňanská drůbež Vodňanské kuř. párky",
-   "price": 119.9,
+   "price": 99.9,
    "orig": 169.9,
-   "pct": 29,
+   "pct": 41,
    "card": null,
    "q": 1.0,
    "u": "kg",
@@ -5848,54 +5752,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "Krahulík Šunkový točený salám",
-   "price": 14.9,
-   "orig": 25.9,
-   "pct": 42,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00154455",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Bivoj Baby šunka nejvyšší jakosti",
-   "price": 16.9,
-   "orig": 32.9,
-   "pct": 48,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00158296",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
    "name": "K-Gold Serrano šunka",
    "price": 1799.0,
    "orig": null,
@@ -6329,9 +6185,9 @@
   {
    "chain": "kaufland",
    "name": "K-CLASSIC Schwarzwaldská šunka",
-   "price": 33.9,
+   "price": 29.9,
    "orig": 39.9,
-   "pct": 15,
+   "pct": 25,
    "card": null,
    "q": 0.1,
    "u": "kg",
@@ -7196,78 +7052,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00143507",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Král sýrů Hermelín sýr s bílou plísní",
-   "price": 59.9,
-   "orig": 107.9,
-   "pct": 44,
-   "card": null,
-   "q": 0.24,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00011555",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Balsýr sýr balkánského typu",
-   "price": 37.9,
-   "orig": null,
-   "pct": null,
-   "card": null,
-   "q": 0.2,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00504622",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Gouda Přírodní polotvrdý sýr plátky",
-   "price": 64.9,
-   "orig": null,
-   "pct": null,
-   "card": null,
-   "q": 0.4,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00117500",
    "p": "syr"
   },
   {
@@ -8785,9 +8569,9 @@
   {
    "chain": "kaufland",
    "name": "Laktos Gouda strouhaná",
-   "price": 34.9,
-   "orig": null,
-   "pct": null,
+   "price": 29.9,
+   "orig": 34.9,
+   "pct": 14,
    "card": null,
    "q": 0.15,
    "u": "kg",
@@ -8809,10 +8593,10 @@
   {
    "chain": "kaufland",
    "name": "Džiugas Tvrdý sýr zrající 12 měsíců",
-   "price": 74.9,
+   "price": 69.9,
    "orig": 109.9,
-   "pct": 31,
-   "card": 69.9,
+   "pct": 36,
+   "card": null,
    "q": 0.18,
    "u": "kg",
    "perUnit": false,
@@ -9336,54 +9120,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "Tatra Tvaroh polotučný",
-   "price": 17.9,
-   "orig": 29.9,
-   "pct": 40,
-   "card": null,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00076882",
-   "p": "tvaroh"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Tatra Tvaroh tučný",
-   "price": 19.9,
-   "orig": 31.9,
-   "pct": 37,
-   "card": null,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-20",
-   "to": "2026-11-22",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00076883",
-   "p": "tvaroh"
-  },
-  {
-   "chain": "kaufland",
    "name": "Olma Tvaroh tučný tuk 9 %",
    "price": 17.9,
    "orig": 30.9,
@@ -9481,9 +9217,9 @@
   {
    "chain": "kaufland",
    "name": "Jaroměřický Tvaroh měkký",
-   "price": 19.9,
+   "price": 14.9,
    "orig": 38.9,
-   "pct": 48,
+   "pct": 61,
    "card": null,
    "q": 0.25,
    "u": "kg",
@@ -9810,7 +9546,7 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1166,
+   "count": 1129,
    "warning": null
   },
   "penny": {
