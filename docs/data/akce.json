@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:21+00:00",
+ "updated": "2026-12-16T15:22+00:00",
  "today": "2026-12-16",
  "area": {
   "name": "Náchodsko",
@@ -10014,13 +10014,13 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1093,
+   "count": 1094,
    "warning": null
   },
   "penny": {
    "ok": true,
    "count": 21,
-   "warning": "počet akcí klesl z 46 na 21"
+   "warning": null
   },
   "lidl": {
    "ok": true,
