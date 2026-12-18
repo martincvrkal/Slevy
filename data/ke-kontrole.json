@@ -252,33 +252,6 @@
   "q": 30.0,
   "u": "ks",
   "perUnit": false,
-  "from": "2026-12-16",
-  "to": "2026-12-17",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20982924",
-  "p": "vejce",
-  "problems": [
-   "chybí cena"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Čerstvá vejce podestýlková velikost S",
-  "price": null,
-  "orig": null,
-  "pct": null,
-  "card": 69.9,
-  "q": 30.0,
-  "u": "ks",
-  "perUnit": false,
   "from": "2026-12-18",
   "to": "2026-12-18",
   "limit": null,
