@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T10:31+00:00",
+ "updated": "2026-12-19T10:00+00:00",
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1092,
+   "count": 1082,
    "warning": null
   },
   "penny": {
    "ok": true,
-   "count": 21,
+   "count": 37,
    "warning": null
   },
   "lidl": {
@@ -19,8 +19,9 @@
  },
  "log": [
   "Kaufland: 3 prodejen v okolí",
-  "Kaufland: 1105 akcí na webu, 1092 platí v okolí",
+  "Kaufland: 1097 akcí na webu, 1082 platí v okolí",
   "Penny: 13 prodejen v okolí",
+  "Penny: web-od-21122026 – 16 akcí na webu",
   "Penny: web-od-16122026 – 21 akcí na webu",
   "Lidl: leták akcni-letak-od-ctvrtka-17-12-20-12-2026 (2026-12-17–2026-12-20), 47 stran",
   "Lidl: chybí ANTHROPIC_API_KEY, leták se nečte"

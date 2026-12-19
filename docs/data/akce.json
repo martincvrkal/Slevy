@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T10:31+00:00",
- "today": "2026-12-18",
+ "updated": "2026-12-19T10:00+00:00",
+ "today": "2026-12-19",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,6 +310,20 @@
    "lng": 15.8176357
   },
   {
+   "id": "penny:3-501731",
+   "chain": "penny",
+   "where": "Náchod, Pražská 373",
+   "lat": 50.40861,
+   "lng": 16.15778
+  },
+  {
+   "id": "penny:3-501049",
+   "chain": "penny",
+   "where": "Jaroměř, Na kameni 23",
+   "lat": 50.35667,
+   "lng": 15.91556
+  },
+  {
    "id": "penny:3-501108",
    "chain": "penny",
    "where": "Dobruška, Solnická 59",
@@ -385,20 +399,6 @@
    "where": "Nové Město nad Metují, T. G. Masaryka 2002",
    "lat": 50.35941,
    "lng": 16.14758
-  },
-  {
-   "id": "penny:3-501731",
-   "chain": "penny",
-   "where": "Náchod, Pražská 373",
-   "lat": 50.40861,
-   "lng": 16.15778
-  },
-  {
-   "id": "penny:3-501049",
-   "chain": "penny",
-   "where": "Jaroměř, Na kameni 23",
-   "lat": 50.35667,
-   "lng": 15.91556
   }
  ],
  "offers": [
@@ -2871,6 +2871,26 @@
    "p": "jogurt"
   },
   {
+   "chain": "penny",
+   "name": "Smetanový jogurt Karlova Koruna",
+   "price": 39.9,
+   "orig": 69.9,
+   "pct": 43,
+   "card": null,
+   "q": 1.0,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-21",
+   "to": "2026-12-23",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-205834",
+   "p": "jogurt"
+  },
+  {
    "chain": "kaufland",
    "name": "L´OR Zrnková káva",
    "price": 499.9,
@@ -4388,6 +4408,26 @@
    "source": "penny-web",
    "url": "https://www.penny.cz/nabidky",
    "rawId": "88-201105",
+   "p": "maslo"
+  },
+  {
+   "chain": "penny",
+   "name": "České máslo Karlova Koruna",
+   "price": 24.9,
+   "orig": 39.9,
+   "pct": 38,
+   "card": null,
+   "q": 0.25,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-21",
+   "to": "2026-12-23",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-207420",
    "p": "maslo"
   },
   {
@@ -9203,6 +9243,26 @@
    "p": "syr"
   },
   {
+   "chain": "penny",
+   "name": "Sýr Jihočeský Eidam 30% plátky",
+   "price": 14.9,
+   "orig": null,
+   "pct": null,
+   "card": null,
+   "q": 0.1,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-21",
+   "to": "2026-12-23",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-102360",
+   "p": "syr"
+  },
+  {
    "chain": "kaufland",
    "name": "K-Bio Špaldové špagety celozrnné",
    "price": 39.9,
@@ -10009,17 +10069,37 @@
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "63000146",
    "p": "veprove"
+  },
+  {
+   "chain": "penny",
+   "name": "Krkovice vepřová BK Dobré maso",
+   "price": 64.9,
+   "orig": 83.9,
+   "pct": 23,
+   "card": null,
+   "q": 0.4,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-21",
+   "to": "2026-12-23",
+   "limit": null,
+   "stores": null,
+   "only": null,
+   "source": "penny-web",
+   "url": "https://www.penny.cz/nabidky",
+   "rawId": "88-22139",
+   "p": "veprove"
   }
  ],
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1092,
+   "count": 1082,
    "warning": null
   },
   "penny": {
    "ok": true,
-   "count": 21,
+   "count": 37,
    "warning": null
   },
   "lidl": {

@@ -252,8 +252,8 @@
   "q": 30.0,
   "u": "ks",
   "perUnit": false,
-  "from": "2026-12-18",
-  "to": "2026-12-18",
+  "from": "2026-12-19",
+  "to": "2026-12-20",
   "limit": null,
   "stores": [
    "kaufland:CZ1410",
@@ -1023,6 +1023,29 @@
   "p": "maslo",
   "problems": [
    "neočekávaná jednotka ks"
+  ]
+ },
+ {
+  "chain": "penny",
+  "name": "Vaječný sen Originál 15%",
+  "price": 89.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.5,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-23",
+  "limit": null,
+  "stores": null,
+  "only": null,
+  "source": "penny-web",
+  "url": "https://www.penny.cz/nabidky",
+  "rawId": "88-102568",
+  "p": "vejce",
+  "problems": [
+   "neočekávaná jednotka l"
   ]
  }
 ]
