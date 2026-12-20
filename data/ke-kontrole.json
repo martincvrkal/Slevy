@@ -191,10 +191,10 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Pyžamo S - XL",
-  "price": 499.9,
-  "orig": null,
-  "pct": null,
-  "card": 449.9,
+  "price": 449.9,
+  "orig": 499.9,
+  "pct": 10,
+  "card": null,
   "q": 1.0,
   "u": "ks",
   "perUnit": true,
@@ -218,10 +218,10 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Pyžamo M - XXL",
-  "price": 499.9,
-  "orig": null,
-  "pct": null,
-  "card": 449.9,
+  "price": 449.9,
+  "orig": 499.9,
+  "pct": 10,
+  "card": null,
   "q": 1.0,
   "u": "ks",
   "perUnit": true,
@@ -326,9 +326,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Domácí obuv 41 - 45",
-  "price": 169.9,
-  "orig": null,
-  "pct": null,
+  "price": 149.9,
+  "orig": 169.9,
+  "pct": 11,
   "card": null,
   "q": null,
   "u": null,
@@ -353,9 +353,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Domácí obuv 37 - 41",
-  "price": 169.9,
-  "orig": null,
-  "pct": null,
+  "price": 149.9,
+  "orig": 169.9,
+  "pct": 11,
   "card": null,
   "q": null,
   "u": null,
@@ -731,9 +731,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Mikina M - XXL",
-  "price": 499.9,
-  "orig": null,
-  "pct": null,
+  "price": 449.9,
+  "orig": 499.9,
+  "pct": 10,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -758,9 +758,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Mikina M - XXL",
-  "price": 599.9,
-  "orig": null,
-  "pct": null,
+  "price": 499.9,
+  "orig": 599.9,
+  "pct": 16,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -839,9 +839,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Mikina S - XL",
-  "price": 499.9,
-  "orig": null,
-  "pct": null,
+  "price": 449.9,
+  "orig": 499.9,
+  "pct": 10,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -866,9 +866,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Mikina S - XL",
-  "price": 599.9,
-  "orig": null,
-  "pct": null,
+  "price": 499.9,
+  "orig": 599.9,
+  "pct": 16,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -893,9 +893,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Tepláky M - XXL",
-  "price": 549.9,
-  "orig": null,
-  "pct": null,
+  "price": 489.9,
+  "orig": 549.9,
+  "pct": 10,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -920,9 +920,9 @@
  {
   "chain": "kaufland",
   "name": "BRUNO BANANI Tepláky S - XL",
-  "price": 549.9,
-  "orig": null,
-  "pct": null,
+  "price": 489.9,
+  "orig": 549.9,
+  "pct": 10,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -974,9 +974,9 @@
  {
   "chain": "kaufland",
   "name": "MUSHY SQUISHY antistresová hračka máslo",
-  "price": 139.9,
-  "orig": null,
-  "pct": null,
+  "price": 109.9,
+  "orig": 139.9,
+  "pct": 21,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -1001,9 +1001,9 @@
  {
   "chain": "kaufland",
   "name": "MUSHY SQUISHY antistresová hračka máslo XL",
-  "price": 179.9,
-  "orig": null,
-  "pct": null,
+  "price": 149.9,
+  "orig": 179.9,
+  "pct": 16,
   "card": null,
   "q": 1.0,
   "u": "ks",
@@ -1023,6 +1023,195 @@
   "p": "maslo",
   "problems": [
    "neočekávaná jednotka ks"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Prima Zmrzlinový dort s příchutí vaječného likéru",
+  "price": 27.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.615,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "20996816",
+  "p": "vejce",
+  "problems": [
+   "neočekávaná jednotka l"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Lorenz Monster munch Bramborový snack",
+  "price": 19.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.075,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00121015",
+  "p": "brambory",
+  "problems": [
+   "cena 265.33 Kč/kg mimo rozsah 5–70"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Kobliha s vaječnolikérovou náplní",
+  "price": 16.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.08,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "20268916",
+  "p": "vejce",
+  "problems": [
+   "neočekávaná jednotka kg"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Caprio Hustý Sirup s příchutí jablka",
+  "price": 19.9,
+  "orig": 31.9,
+  "pct": 37,
+  "card": null,
+  "q": 0.7,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00105753",
+  "p": "jablka",
+  "problems": [
+   "neočekávaná jednotka l"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Radegast Ryze hořká 12 Pivo světlý ležák",
+  "price": 21.9,
+  "orig": 29.9,
+  "pct": 26,
+  "card": null,
+  "q": 0.5,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00044619",
+  "p": "ryze",
+  "problems": [
+   "neočekávaná jednotka l"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "K-Classic Slunečnicový olej",
+  "price": 24.9,
+  "orig": 29.9,
+  "pct": 16,
+  "card": null,
+  "q": 1.0,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-23",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00100724",
+  "p": "olej",
+  "problems": [
+   "cena 24.90 Kč/l mimo rozsah 25–450"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Radegast Ryze Hořká 12 Pivo světlý ležák",
+  "price": 19.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.5,
+  "u": "l",
+  "perUnit": false,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00044673",
+  "p": "ryze",
+  "problems": [
+   "neočekávaná jednotka l"
   ]
  },
  {
