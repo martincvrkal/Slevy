@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T10:06+00:00",
- "today": "2026-12-20",
+ "updated": "2026-12-21T11:46+00:00",
+ "today": "2026-12-21",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -373,18 +373,18 @@
    "lng": 16.04699
   },
   {
-   "id": "penny:3-501567",
-   "chain": "penny",
-   "where": "Broumov, U Dolní Brány 313",
-   "lat": 50.58316,
-   "lng": 16.33339
-  },
-  {
    "id": "penny:3-501135",
    "chain": "penny",
    "where": "Hronov, Hostovského 967",
    "lat": 50.47182,
    "lng": 16.18128
+  },
+  {
+   "id": "penny:3-501567",
+   "chain": "penny",
+   "where": "Broumov, U Dolní Brány 313",
+   "lat": 50.58316,
+   "lng": 16.33339
   },
   {
    "id": "penny:3-501145",
@@ -1316,30 +1316,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "K-Jarmark Lámankový chléb",
-   "price": 29.9,
-   "orig": 39.9,
-   "pct": 25,
-   "card": null,
-   "q": 0.5,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20703489",
-   "p": "chleb"
-  },
-  {
-   "chain": "kaufland",
    "name": "Kváskový chléb s restovanou cibulkou",
    "price": 29.9,
    "orig": 44.9,
@@ -2176,54 +2152,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "20171733",
-   "p": "jogurt"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Olma Florian Jogurt různé druhy",
-   "price": 8.9,
-   "orig": 12.9,
-   "pct": 31,
-   "card": null,
-   "q": 0.15,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00409651",
-   "p": "jogurt"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Müller Mix jogurt",
-   "price": 12.9,
-   "orig": 22.9,
-   "pct": 43,
-   "card": null,
-   "q": 0.13,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00113460",
    "p": "jogurt"
   },
   {
@@ -5248,30 +5176,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "Pragolaktos Mléko trvanlivé",
-   "price": 16.9,
-   "orig": null,
-   "pct": null,
-   "card": 15.9,
-   "q": 1.0,
-   "u": "l",
-   "perUnit": false,
-   "from": "2026-11-25",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00123122",
-   "p": "mleko"
-  },
-  {
-   "chain": "kaufland",
    "name": "Madeta Jihočeské mléko trvanlivé plnotučné",
    "price": 16.9,
    "orig": null,
@@ -5600,30 +5504,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00126119",
-   "p": "mouka"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Babiččina volba Mouka hladká",
-   "price": 39.9,
-   "orig": null,
-   "pct": null,
-   "card": null,
-   "q": 2.0,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00148856",
    "p": "mouka"
   },
   {
@@ -6848,54 +6728,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "20819459",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
-   "name": "K-Jarmark Dušená šunka výběrová",
-   "price": 19.9,
-   "orig": 22.9,
-   "pct": 13,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00209341",
-   "p": "sunka"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Chodura Bohemia šunka výběrová",
-   "price": 16.9,
-   "orig": 32.9,
-   "pct": 48,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "01004800",
    "p": "sunka"
   },
   {
@@ -8656,126 +8488,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "20622549",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Král sýrů Hermelín Sýr s bílou plísní na povrchu",
-   "price": 29.9,
-   "orig": 56.9,
-   "pct": 47,
-   "card": null,
-   "q": 0.12,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00506020",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Niva Sýr s modrou plísní",
-   "price": 17.9,
-   "orig": 22.9,
-   "pct": 21,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "01001131",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Gouda Polotvrdý sýr",
-   "price": 14.9,
-   "orig": 21.9,
-   "pct": 31,
-   "card": null,
-   "q": 0.1,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "01004313",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Veselá kráva Tavený sýr XL balení",
-   "price": 52.9,
-   "orig": 96.9,
-   "pct": 45,
-   "card": null,
-   "q": 0.24,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00505460",
-   "p": "syr"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Nowaco Obalovaný sýr Gouda",
-   "price": 86.9,
-   "orig": 119.9,
-   "pct": 27,
-   "card": null,
-   "q": 0.4,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-11-27",
-   "to": "2026-11-29",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20928950",
    "p": "syr"
   },
   {
@@ -11920,30 +11632,6 @@
   },
   {
    "chain": "kaufland",
-   "name": "K-Mistři od fochu Vepřový bok bez kosti vakuové balení",
-   "price": 76.9,
-   "orig": 184.9,
-   "pct": 58,
-   "card": null,
-   "q": 1.0,
-   "u": "kg",
-   "perUnit": true,
-   "from": "2026-12-21",
-   "to": "2026-12-27",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "63000022",
-   "p": "veprove"
-  },
-  {
-   "chain": "kaufland",
    "name": "Hamé Vepřové maso",
    "price": 59.9,
    "orig": null,
@@ -11990,13 +11678,13 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 1678,
+   "count": 938,
    "warning": null
   },
   "penny": {
    "ok": true,
-   "count": 37,
-   "warning": null
+   "count": 16,
+   "warning": "počet akcí klesl z 37 na 16"
   },
   "lidl": {
    "ok": true,
