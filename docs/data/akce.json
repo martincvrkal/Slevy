@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:27+00:00",
- "today": "2026-12-23",
+ "updated": "2026-12-24T11:27+00:00",
+ "today": "2026-12-24",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,6 +310,48 @@
    "lng": 15.8176357
   },
   {
+   "id": "penny:3-501731",
+   "chain": "penny",
+   "where": "Náchod, Pražská 373",
+   "lat": 50.40861,
+   "lng": 16.15778
+  },
+  {
+   "id": "penny:3-501049",
+   "chain": "penny",
+   "where": "Jaroměř, Na kameni 23",
+   "lat": 50.35667,
+   "lng": 15.91556
+  },
+  {
+   "id": "penny:3-501108",
+   "chain": "penny",
+   "where": "Dobruška, Solnická 59",
+   "lat": 50.28893,
+   "lng": 16.16744
+  },
+  {
+   "id": "penny:3-501787",
+   "chain": "penny",
+   "where": "Police nad Metují, Komenského nám. 110",
+   "lat": 50.53944,
+   "lng": 16.23267
+  },
+  {
+   "id": "penny:3-501789",
+   "chain": "penny",
+   "where": "Úpice, Revoluční 1117",
+   "lat": 50.51373,
+   "lng": 16.01212
+  },
+  {
+   "id": "penny:3-501793",
+   "chain": "penny",
+   "where": "Česká Skalice, T. G. Masaryka 864",
+   "lat": 50.39614,
+   "lng": 16.04699
+  },
+  {
    "id": "penny:3-501135",
    "chain": "penny",
    "where": "Hronov, Hostovského 967",
@@ -357,48 +399,6 @@
    "where": "Nové Město nad Metují, T. G. Masaryka 2002",
    "lat": 50.35941,
    "lng": 16.14758
-  },
-  {
-   "id": "penny:3-501731",
-   "chain": "penny",
-   "where": "Náchod, Pražská 373",
-   "lat": 50.40861,
-   "lng": 16.15778
-  },
-  {
-   "id": "penny:3-501049",
-   "chain": "penny",
-   "where": "Jaroměř, Na kameni 23",
-   "lat": 50.35667,
-   "lng": 15.91556
-  },
-  {
-   "id": "penny:3-501108",
-   "chain": "penny",
-   "where": "Dobruška, Solnická 59",
-   "lat": 50.28893,
-   "lng": 16.16744
-  },
-  {
-   "id": "penny:3-501787",
-   "chain": "penny",
-   "where": "Police nad Metují, Komenského nám. 110",
-   "lat": 50.53944,
-   "lng": 16.23267
-  },
-  {
-   "id": "penny:3-501789",
-   "chain": "penny",
-   "where": "Úpice, Revoluční 1117",
-   "lat": 50.51373,
-   "lng": 16.01212
-  },
-  {
-   "id": "penny:3-501793",
-   "chain": "penny",
-   "where": "Česká Skalice, T. G. Masaryka 864",
-   "lat": 50.39614,
-   "lng": 16.04699
   }
  ],
  "offers": [
@@ -429,9 +429,9 @@
   {
    "chain": "kaufland",
    "name": "Banány",
-   "price": 19.9,
+   "price": 14.9,
    "orig": 39.9,
-   "pct": 50,
+   "pct": 62,
    "card": null,
    "q": 1.0,
    "u": "kg",
@@ -2421,9 +2421,9 @@
   {
    "chain": "kaufland",
    "name": "Skyr Jogurt islandského typu",
-   "price": 14.9,
+   "price": 12.9,
    "orig": 22.9,
-   "pct": 34,
+   "pct": 43,
    "card": null,
    "q": 0.13,
    "u": "kg",
@@ -2541,9 +2541,9 @@
   {
    "chain": "kaufland",
    "name": "Hollandia Jogurt",
-   "price": 15.9,
+   "price": 13.9,
    "orig": 19.9,
-   "pct": 20,
+   "pct": 30,
    "card": null,
    "q": 0.38,
    "u": "kg",
@@ -2565,9 +2565,9 @@
   {
    "chain": "kaufland",
    "name": "Gurmán Klub Pomazánka á la krab s jogurtem",
-   "price": 13.9,
+   "price": 11.9,
    "orig": 19.9,
-   "pct": 30,
+   "pct": 40,
    "card": null,
    "q": 0.1,
    "u": "kg",
@@ -3824,7 +3824,7 @@
    "price": 99.9,
    "orig": null,
    "pct": null,
-   "card": 89.9,
+   "card": null,
    "q": 1.0,
    "u": "kg",
    "perUnit": true,
@@ -4094,6 +4094,30 @@
    "perUnit": false,
    "from": "2026-12-21",
    "to": "2026-12-23",
+   "limit": null,
+   "stores": [
+    "kaufland:CZ1410",
+    "kaufland:CZ1850",
+    "kaufland:CZ4410"
+   ],
+   "only": null,
+   "source": "kaufland-web",
+   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+   "rawId": "00600130",
+   "p": "maslo"
+  },
+  {
+   "chain": "kaufland",
+   "name": "K-Classic Máslo",
+   "price": 27.9,
+   "orig": null,
+   "pct": null,
+   "card": null,
+   "q": 0.25,
+   "u": "kg",
+   "perUnit": false,
+   "from": "2026-12-24",
+   "to": "2026-12-27",
    "limit": null,
    "stores": [
     "kaufland:CZ1410",
@@ -6301,9 +6325,9 @@
   {
    "chain": "kaufland",
    "name": "VÁHALA Šunka Delikates s hříbky",
-   "price": 19.9,
+   "price": 17.9,
    "orig": 24.9,
-   "pct": 20,
+   "pct": 28,
    "card": null,
    "q": 0.1,
    "u": "kg",
@@ -8489,9 +8513,9 @@
   {
    "chain": "kaufland",
    "name": "Milki Line Cottage čerstvý sýr natur/light",
-   "price": 19.9,
+   "price": 14.9,
    "orig": 25.9,
-   "pct": 23,
+   "pct": 42,
    "card": null,
    "q": 0.15,
    "u": "kg",
@@ -9265,9 +9289,9 @@
   {
    "chain": "kaufland",
    "name": "K-Jarmark Tvaroh měkký",
-   "price": 19.9,
+   "price": 17.9,
    "orig": 25.9,
-   "pct": 23,
+   "pct": 30,
    "card": null,
    "q": 0.25,
    "u": "kg",
@@ -9710,12 +9734,12 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 950,
+   "count": 946,
    "warning": null
   },
   "penny": {
    "ok": true,
-   "count": 40,
+   "count": 24,
    "warning": null
   },
   "lidl": {
