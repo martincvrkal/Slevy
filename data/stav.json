@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T11:27+00:00",
+ "updated": "2026-12-25T11:30+00:00",
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 946,
+   "count": 934,
    "warning": null
   },
   "penny": {
@@ -19,7 +19,7 @@
  },
  "log": [
   "Kaufland: 3 prodejen v okolí",
-  "Kaufland: 961 akcí na webu, 946 platí v okolí",
+  "Kaufland: 948 akcí na webu, 934 platí v okolí",
   "Penny: 13 prodejen v okolí",
   "Penny: web-od-27122026 – 24 akcí na webu",
   "Lidl: leták akcni-letak-od-pondeli-21-12-27-12-2026 (2026-12-21–2026-12-27), 52 stran",

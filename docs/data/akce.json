@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:27+00:00",
- "today": "2026-12-24",
+ "updated": "2026-12-25T11:30+00:00",
+ "today": "2026-12-25",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,6 +310,55 @@
    "lng": 15.8176357
   },
   {
+   "id": "penny:3-501135",
+   "chain": "penny",
+   "where": "Hronov, Hostovského 967",
+   "lat": 50.47182,
+   "lng": 16.18128
+  },
+  {
+   "id": "penny:3-501145",
+   "chain": "penny",
+   "where": "Červený Kostelec, 5. května 1238",
+   "lat": 50.47651,
+   "lng": 16.0894
+  },
+  {
+   "id": "penny:3-501186",
+   "chain": "penny",
+   "where": "Náchod, Běloveská 2085",
+   "lat": 50.41796,
+   "lng": 16.17687
+  },
+  {
+   "id": "penny:3-501567",
+   "chain": "penny",
+   "where": "Broumov, U Dolní Brány 313",
+   "lat": 50.58316,
+   "lng": 16.33339
+  },
+  {
+   "id": "penny:3-501084",
+   "chain": "penny",
+   "where": "Dvůr Králové, 17. Listopadu 3018",
+   "lat": 50.42889,
+   "lng": 15.81778
+  },
+  {
+   "id": "penny:3-501551",
+   "chain": "penny",
+   "where": "Jaroměř, Na Cihelách 13",
+   "lat": 50.34926,
+   "lng": 15.91231
+  },
+  {
+   "id": "penny:3-501757",
+   "chain": "penny",
+   "where": "Nové Město nad Metují, T. G. Masaryka 2002",
+   "lat": 50.35941,
+   "lng": 16.14758
+  },
+  {
    "id": "penny:3-501731",
    "chain": "penny",
    "where": "Náchod, Pražská 373",
@@ -350,55 +399,6 @@
    "where": "Česká Skalice, T. G. Masaryka 864",
    "lat": 50.39614,
    "lng": 16.04699
-  },
-  {
-   "id": "penny:3-501135",
-   "chain": "penny",
-   "where": "Hronov, Hostovského 967",
-   "lat": 50.47182,
-   "lng": 16.18128
-  },
-  {
-   "id": "penny:3-501145",
-   "chain": "penny",
-   "where": "Červený Kostelec, 5. května 1238",
-   "lat": 50.47651,
-   "lng": 16.0894
-  },
-  {
-   "id": "penny:3-501186",
-   "chain": "penny",
-   "where": "Náchod, Běloveská 2085",
-   "lat": 50.41796,
-   "lng": 16.17687
-  },
-  {
-   "id": "penny:3-501567",
-   "chain": "penny",
-   "where": "Broumov, U Dolní Brány 313",
-   "lat": 50.58316,
-   "lng": 16.33339
-  },
-  {
-   "id": "penny:3-501551",
-   "chain": "penny",
-   "where": "Jaroměř, Na Cihelách 13",
-   "lat": 50.34926,
-   "lng": 15.91231
-  },
-  {
-   "id": "penny:3-501084",
-   "chain": "penny",
-   "where": "Dvůr Králové, 17. Listopadu 3018",
-   "lat": 50.42889,
-   "lng": 15.81778
-  },
-  {
-   "id": "penny:3-501757",
-   "chain": "penny",
-   "where": "Nové Město nad Metují, T. G. Masaryka 2002",
-   "lat": 50.35941,
-   "lng": 16.14758
   }
  ],
  "offers": [
@@ -3841,54 +3841,6 @@
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00302040",
    "p": "kureci-prsa"
-  },
-  {
-   "chain": "kaufland",
-   "name": "K-Classic Máslo",
-   "price": 29.9,
-   "orig": 36.9,
-   "pct": 18,
-   "card": 22.9,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-12-02",
-   "to": "2026-12-03",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00600130",
-   "p": "maslo"
-  },
-  {
-   "chain": "kaufland",
-   "name": "Máslo",
-   "price": 29.9,
-   "orig": 36.9,
-   "pct": 18,
-   "card": 22.9,
-   "q": 0.25,
-   "u": "kg",
-   "perUnit": false,
-   "from": "2026-12-02",
-   "to": "2026-12-03",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "20280560",
-   "p": "maslo"
   },
   {
    "chain": "kaufland",
@@ -9734,7 +9686,7 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 946,
+   "count": 934,
    "warning": null
   },
   "penny": {
