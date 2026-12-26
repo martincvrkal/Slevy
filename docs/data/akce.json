@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T11:30+00:00",
- "today": "2026-12-25",
+ "updated": "2026-12-26T10:57+00:00",
+ "today": "2026-12-26",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -310,32 +310,11 @@
    "lng": 15.8176357
   },
   {
-   "id": "penny:3-501135",
+   "id": "penny:3-501551",
    "chain": "penny",
-   "where": "Hronov, Hostovského 967",
-   "lat": 50.47182,
-   "lng": 16.18128
-  },
-  {
-   "id": "penny:3-501145",
-   "chain": "penny",
-   "where": "Červený Kostelec, 5. května 1238",
-   "lat": 50.47651,
-   "lng": 16.0894
-  },
-  {
-   "id": "penny:3-501186",
-   "chain": "penny",
-   "where": "Náchod, Běloveská 2085",
-   "lat": 50.41796,
-   "lng": 16.17687
-  },
-  {
-   "id": "penny:3-501567",
-   "chain": "penny",
-   "where": "Broumov, U Dolní Brány 313",
-   "lat": 50.58316,
-   "lng": 16.33339
+   "where": "Jaroměř, Na Cihelách 13",
+   "lat": 50.34926,
+   "lng": 15.91231
   },
   {
    "id": "penny:3-501084",
@@ -343,13 +322,6 @@
    "where": "Dvůr Králové, 17. Listopadu 3018",
    "lat": 50.42889,
    "lng": 15.81778
-  },
-  {
-   "id": "penny:3-501551",
-   "chain": "penny",
-   "where": "Jaroměř, Na Cihelách 13",
-   "lat": 50.34926,
-   "lng": 15.91231
   },
   {
    "id": "penny:3-501757",
@@ -399,6 +371,34 @@
    "where": "Česká Skalice, T. G. Masaryka 864",
    "lat": 50.39614,
    "lng": 16.04699
+  },
+  {
+   "id": "penny:3-501135",
+   "chain": "penny",
+   "where": "Hronov, Hostovského 967",
+   "lat": 50.47182,
+   "lng": 16.18128
+  },
+  {
+   "id": "penny:3-501145",
+   "chain": "penny",
+   "where": "Červený Kostelec, 5. května 1238",
+   "lat": 50.47651,
+   "lng": 16.0894
+  },
+  {
+   "id": "penny:3-501186",
+   "chain": "penny",
+   "where": "Náchod, Běloveská 2085",
+   "lat": 50.41796,
+   "lng": 16.17687
+  },
+  {
+   "id": "penny:3-501567",
+   "chain": "penny",
+   "where": "Broumov, U Dolní Brány 313",
+   "lat": 50.58316,
+   "lng": 16.33339
   }
  ],
  "offers": [
@@ -4596,30 +4596,6 @@
    "source": "kaufland-web",
    "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
    "rawId": "00154248",
-   "p": "olej"
-  },
-  {
-   "chain": "kaufland",
-   "name": "K-Classic Slunečnicový olej",
-   "price": 29.9,
-   "orig": null,
-   "pct": 9,
-   "card": 24.9,
-   "q": 1.0,
-   "u": "l",
-   "perUnit": false,
-   "from": "2026-12-02",
-   "to": "2026-12-04",
-   "limit": null,
-   "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
-   ],
-   "only": null,
-   "source": "kaufland-web",
-   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-   "rawId": "00100724",
    "p": "olej"
   },
   {
