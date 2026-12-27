@@ -148,9 +148,7 @@
   "to": "2026-12-26",
   "limit": null,
   "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
+   "kaufland:CZ1850"
   ],
   "only": null,
   "source": "kaufland-web",

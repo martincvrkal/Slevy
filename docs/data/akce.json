@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T10:57+00:00",
- "today": "2026-12-26",
+ "updated": "2026-12-27T11:09+00:00",
+ "today": "2026-12-27",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -512,9 +512,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -2668,9 +2666,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -2692,9 +2688,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -2716,9 +2710,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -4540,9 +4532,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -4564,9 +4554,7 @@
    "to": "2026-12-26",
    "limit": null,
    "stores": [
-    "kaufland:CZ1410",
-    "kaufland:CZ1850",
-    "kaufland:CZ4410"
+    "kaufland:CZ1850"
    ],
    "only": null,
    "source": "kaufland-web",
@@ -9666,9 +9654,9 @@
    "warning": null
   },
   "penny": {
-   "ok": true,
-   "count": 24,
-   "warning": null
+   "ok": false,
+   "count": 0,
+   "error": "Nepodařilo se stáhnout https://www.penny.cz/api/stores: HTTP Error 403: Forbidden"
   },
   "lidl": {
    "ok": true,
