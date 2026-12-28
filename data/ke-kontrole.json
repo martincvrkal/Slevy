@@ -1,43 +1,16 @@
 [
  {
   "chain": "kaufland",
-  "name": "Prima Zmrzlinový dort s příchutí vaječného likéru",
-  "price": 27.9,
-  "orig": null,
-  "pct": null,
+  "name": "Tatra Piknik/Pikao/Jesenka zahuštěné mléko",
+  "price": 26.9,
+  "orig": 39.9,
+  "pct": 32,
   "card": null,
-  "q": 0.615,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20996816",
-  "p": "vejce",
-  "problems": [
-   "neočekávaná jednotka l"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Lorenz Monster munch Bramborový snack",
-  "price": 19.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 0.075,
+  "q": 0.14,
   "u": "kg",
   "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
+  "from": "2026-12-28",
+  "to": "2027-01-05",
   "limit": null,
   "stores": [
    "kaufland:CZ1410",
@@ -47,51 +20,132 @@
   "only": null,
   "source": "kaufland-web",
   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00121015",
-  "p": "brambory",
-  "problems": [
-   "cena 265.33 Kč/kg mimo rozsah 5–70"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Kobliha s vaječnolikérovou náplní",
-  "price": 16.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 0.08,
-  "u": "kg",
-  "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20268916",
-  "p": "vejce",
+  "rawId": "00109372",
+  "p": "mleko",
   "problems": [
    "neočekávaná jednotka kg"
   ]
  },
  {
   "chain": "kaufland",
-  "name": "Caprio Hustý Sirup s příchutí jablka",
-  "price": 19.9,
-  "orig": 31.9,
-  "pct": 37,
+  "name": "Ghost Snack Bramborový snack",
+  "price": 13.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.07,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-28",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00084295",
+  "p": "brambory",
+  "problems": [
+   "cena 198.57 Kč/kg mimo rozsah 5–70"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "POM-BÄR Bramborový snack",
+  "price": 39.9,
+  "orig": 54.9,
+  "pct": 27,
+  "card": null,
+  "q": 0.11,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-28",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "00108763",
+  "p": "brambory",
+  "problems": [
+   "cena 362.73 Kč/kg mimo rozsah 5–70"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Koblihový banánek s náplní",
+  "price": 12.9,
+  "orig": 14.9,
+  "pct": 13,
+  "card": null,
+  "q": 0.075,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-28",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "20270340",
+  "p": "banany",
+  "problems": [
+   "cena 172.00 Kč/kg mimo rozsah 10–90"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Pez Hroznový cukr",
+  "price": 10.9,
+  "orig": 15.9,
+  "pct": 31,
+  "card": null,
+  "q": 0.039,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2026-12-28",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": [
+   "kaufland:CZ1410",
+   "kaufland:CZ1850",
+   "kaufland:CZ4410"
+  ],
+  "only": null,
+  "source": "kaufland-web",
+  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
+  "rawId": "02706861",
+  "p": "cukr",
+  "problems": [
+   "cena 279.49 Kč/kg mimo rozsah 10–70"
+  ]
+ },
+ {
+  "chain": "kaufland",
+  "name": "Sunar Kojenecké mléko",
+  "price": 379.9,
+  "orig": null,
+  "pct": null,
   "card": null,
   "q": 0.7,
-  "u": "l",
+  "u": "kg",
   "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
+  "from": "2026-12-28",
+  "to": "2027-01-05",
   "limit": null,
   "stores": [
    "kaufland:CZ1410",
@@ -101,24 +155,24 @@
   "only": null,
   "source": "kaufland-web",
   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00105753",
-  "p": "jablka",
+  "rawId": "20673341",
+  "p": "mleko",
   "problems": [
-   "neočekávaná jednotka l"
+   "neočekávaná jednotka kg"
   ]
  },
  {
   "chain": "kaufland",
-  "name": "Radegast Ryze hořká 12 Pivo světlý ležák",
-  "price": 21.9,
-  "orig": 29.9,
-  "pct": 26,
-  "card": null,
-  "q": 0.5,
-  "u": "l",
+  "name": "Danone Actimel Jogurtové mléko s L. casei různé druhy",
+  "price": 79.9,
+  "orig": 134.9,
+  "pct": 40,
+  "card": 69.9,
+  "q": 0.8,
+  "u": "kg",
   "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
+  "from": "2027-01-02",
+  "to": "2027-01-05",
   "limit": null,
   "stores": [
    "kaufland:CZ1410",
@@ -128,62 +182,10 @@
   "only": null,
   "source": "kaufland-web",
   "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00044619",
-  "p": "ryze",
+  "rawId": "00408202",
+  "p": "mleko",
   "problems": [
-   "neočekávaná jednotka l"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Vonná svíčka 115 g jablko a skořice",
-  "price": 94.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 1.0,
-  "u": "ks",
-  "perUnit": true,
-  "from": "2026-11-25",
-  "to": "2026-12-26",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1850"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "20965575",
-  "p": "jablka",
-  "problems": [
-   "neočekávaná jednotka ks"
-  ]
- },
- {
-  "chain": "kaufland",
-  "name": "Radegast Ryze Hořká 12 Pivo světlý ležák",
-  "price": 19.9,
-  "orig": null,
-  "pct": null,
-  "card": null,
-  "q": 0.5,
-  "u": "l",
-  "perUnit": false,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
-  "limit": null,
-  "stores": [
-   "kaufland:CZ1410",
-   "kaufland:CZ1850",
-   "kaufland:CZ4410"
-  ],
-  "only": null,
-  "source": "kaufland-web",
-  "url": "https://prodejny.kaufland.cz/nabidka/prehled.html",
-  "rawId": "00044673",
-  "p": "ryze",
-  "problems": [
-   "neočekávaná jednotka l"
+   "neočekávaná jednotka kg"
   ]
  }
 ]
