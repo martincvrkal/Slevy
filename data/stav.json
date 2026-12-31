@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T11:51+00:00",
+ "updated": "2026-12-31T12:17+00:00",
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 736,
+   "count": 735,
    "warning": null
   },
   "penny": {
-   "ok": true,
-   "count": 24,
-   "warning": null
+   "ok": false,
+   "count": 0,
+   "error": "Nepodařilo se stáhnout https://www.penny.cz/api/stores: HTTP Error 403: Forbidden"
   },
   "lidl": {
    "ok": true,
@@ -19,10 +19,10 @@
  },
  "log": [
   "Kaufland: 3 prodejen v okolí",
-  "Kaufland: 754 akcí na webu, 736 platí v okolí",
-  "Penny: 13 prodejen v okolí",
-  "Penny: web-od-27122026 – 24 akcí na webu",
+  "Kaufland: 753 akcí na webu, 735 platí v okolí",
+  "CHYBA penny: Nepodařilo se stáhnout https://www.penny.cz/api/stores: HTTP Error 403: Forbidden",
   "Lidl: leták akcni-letak-od-pondeli-28-12-2026-3-1-2027 (2026-12-28–2027-01-03), 48 stran",
-  "Lidl: chybí ANTHROPIC_API_KEY, leták se nečte"
+  "Lidl: chybí ANTHROPIC_API_KEY, leták se nečte",
+  "Převzato z minulého běhu: 5 platných akcí (lidl, penny)"
  ]
 }

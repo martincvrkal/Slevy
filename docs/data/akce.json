@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T11:51+00:00",
- "today": "2026-12-30",
+ "updated": "2026-12-31T12:17+00:00",
+ "today": "2026-12-31",
  "area": {
   "name": "Náchodsko",
   "center": {
@@ -9398,13 +9398,13 @@
  "sources": {
   "kaufland": {
    "ok": true,
-   "count": 736,
+   "count": 735,
    "warning": null
   },
   "penny": {
-   "ok": true,
-   "count": 24,
-   "warning": null
+   "ok": false,
+   "count": 0,
+   "error": "Nepodařilo se stáhnout https://www.penny.cz/api/stores: HTTP Error 403: Forbidden"
   },
   "lidl": {
    "ok": true,
