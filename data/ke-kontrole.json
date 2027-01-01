@@ -187,5 +187,51 @@
   "problems": [
    "neočekávaná jednotka kg"
   ]
+ },
+ {
+  "chain": "penny",
+  "name": "Máslo Lakmilk",
+  "price": 19.9,
+  "orig": null,
+  "pct": null,
+  "card": null,
+  "q": 0.25,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2027-01-02",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": null,
+  "only": null,
+  "source": "penny-web",
+  "url": "https://www.penny.cz/nabidky",
+  "rawId": "88-208429",
+  "p": "maslo",
+  "problems": [
+   "cena 79.60 Kč/kg mimo rozsah 80–700"
+  ]
+ },
+ {
+  "chain": "penny",
+  "name": "Těstoviny kolínka Karlova Koruna",
+  "price": 8.9,
+  "orig": 11.9,
+  "pct": 25,
+  "card": null,
+  "q": 0.5,
+  "u": "kg",
+  "perUnit": false,
+  "from": "2027-01-02",
+  "to": "2027-01-05",
+  "limit": null,
+  "stores": null,
+  "only": null,
+  "source": "penny-web",
+  "url": "https://www.penny.cz/nabidky",
+  "rawId": "88-209565",
+  "p": "testoviny",
+  "problems": [
+   "cena 17.80 Kč/kg mimo rozsah 20–250"
+  ]
  }
 ]
